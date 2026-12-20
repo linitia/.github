@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Linitia">
+  <mask id="linitia-counters" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+    <rect width="120" height="120" fill="#fff"/>
+    <circle cx="60" cy="28" r="7.5"/><circle cx="28" cy="90" r="7.5"/><circle cx="92" cy="90" r="7.5"/>
+  </mask>
+  <g mask="url(#linitia-counters)" fill="#ffffff">
+    <path d="M60 28 L28 90 H92" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="60" cy="28" r="16"/><circle cx="28" cy="90" r="16"/><circle cx="92" cy="90" r="16"/>
+  </g>
+</svg>
